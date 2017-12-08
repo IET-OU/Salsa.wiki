@@ -36,7 +36,7 @@ T- how to fork a project
 This is placed in [your_install_directory]\SalsaBeacons\app\src\main\assets\ and then referenced from the value you place in <uri> in any of the XML config files. The content to be placed in assets should be written in HTML5 and use relative links for all images, CSS and javascript.
 The structure of the assets directory is as follows: 
 
-<pre>
+
 assets
 |---- beacons
 |     |---- beacon_1_2
@@ -59,17 +59,17 @@ assets
 |---- images
 |     |---- 3-stripe.png
 |     |---- salsa-logo.png
-</pre>
+
 
 ## Recompiling the Salsa app
 Once you’ve added new content or edited existing you’ll need to recompile the app to include this content. To do this you’ll need to:
-1.	Goto Build -> Generate Signed APK… in Android Studio
-2.	Use the file called myjavakeystore to generate the APK _[instructions for how to do this]_
-3.	Add Key alias, Key store password and Key password _(in the interface)_
-4.	Click next in the wizard in Android Studio after adding the key store details
-5.	Then click Finish and wait for the APK to be built
-6.	When it finishes click on the ‘Show in Explorer’ button of the dialog window that appears
-7.	Copy and rename (to the appropriate version name) the generated app-release.apk file to your local space, ready for distributing and uploading to Android phones. _(Process for distributing below)_
+1. Goto Build -> Generate Signed APK… in Android Studio
+1. Use the file called myjavakeystore to generate the APK _[instructions for how to do this]_
+1. Add Key alias, Key store password and Key password _(in the interface)_
+1. Click next in the wizard in Android Studio after adding the key store details
+1. Then click Finish and wait for the APK to be built
+1. When it finishes click on the ‘Show in Explorer’ button of the dialog window that appears
+1. Copy and rename (to the appropriate version name) the generated app-release.apk file to your local space, ready for distributing and uploading to Android phones. _(Process for distributing below)_
 
 ## Installation guidance for the Salsa app
 How to install the .apk file on an Android Phone
