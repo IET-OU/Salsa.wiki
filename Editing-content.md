@@ -62,12 +62,12 @@ assets
 ## Recompiling the Salsa app
 Once you’ve added new content or edited existing you’ll need to recompile the app to include this content. To do this you’ll need to:
 1.	Goto Build -> Generate Signed APK… in Android Studio
-2.	Use the file called myjavakeystore to generate the APK, located at: \\appleton\IET-Research-and-Scholarship\Innovating-Pedagogy-Programme\External\SALSA 194.2014\Team_Work_Area\WP2-beacon\keystore-for-app-signing - you may want to make a local copy of this
-3.	Use Password Gorilla (ask a member of LTT team to set this up) to retrieve the Key alias, Key store password and Key password, found under Projects -> Salsa -> KeyStore
+2.	Use the file called myjavakeystore to generate the APK _[instructions for how to do this]_
+3.	Add Key alias, Key store password and Key password _(in the interface)_
 4.	Click next in the wizard in Android Studio after adding the key store details
 5.	Then click Finish and wait for the APK to be built
 6.	When it finishes click on the ‘Show in Explorer’ button of the dialog window that appears
-7.	Copy and rename (to the appropriate version name) the generated app-release.apk file to appleton: \\appleton\IET-Research-and-Scholarship\Innovating-Pedagogy-Programme\External\SALSA 194.2014\Team_Work_Area\WP2-beacon\app-releases
+7.	Copy and rename (to the appropriate version name) the generated app-release.apk file to your local space, ready for distributing and uploading to Android phones. _(Process for distributing below)_
 
 ## Installation guidance for the Salsa app
 How to install the .apk file on an Android Phone
