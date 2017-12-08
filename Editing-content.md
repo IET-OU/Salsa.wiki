@@ -1,6 +1,6 @@
 # Adding content to the Salsa app
 
-The Salsa app is compiled with the content that it uses and so to add content means the need to recompile the app. To do this you’ll need a copy of the code and also a way of compiling it. Here’s a rundown of what you need to do to set up your environment (Get a member of the LTT team to help with this):
+The Salsa app is compiled with the content that it uses and so to add content means the need to recompile the app. To do this you’ll need a copy of the code and also a way of compiling it. Here’s a rundown of what you need to do to set up your environment:
 
 1.	Install Java Development Kit (JDK) 7 or later I’ve installed 8: http://www.oracle.com/technetwork/java/javase/downloads/index.html
 a.	Download this to your desktop (e.g. jdk-8u111-windows-x64.exe)
@@ -35,3 +35,45 @@ T- how to fork a project
 ## The actual content
 This is placed in [your_install_directory]\SalsaBeacons\app\src\main\assets\ and then referenced from the value you place in <uri> in any of the XML config files. The content to be placed in assets should be written in HTML5 and use relative links for all images, CSS and javascript.
 The structure of the assets directory is as follows: 
+
+assets
+|---- beacons
+|     |---- beacon_1_2
+|     |     |---- audio
+|     |     |     |---- audio.mp3
+|     |     |---- content.html
+|     |---- beacon_1_3
+|     |     |---- content.html
+|---- beacons-fr
+|     |---- beacon_1_2
+|     |     |---- audio
+|     |     |     |---- audio.mp3
+|     |     |---- content.html
+|     |---- beacon_1_3
+|     |     |---- content.html
+|---- js
+|     |---- kitkat_workaround.js
+|---- styles
+|     |---- styles.css
+|---- images
+|     |---- 3-stripe.png
+|     |---- salsa-logo.png
+
+## Recompiling the Salsa app
+Once you’ve added new content or edited existing you’ll need to recompile the app to include this content. To do this you’ll need to:
+1.	Goto Build -> Generate Signed APK… in Android Studio
+2.	Use the file called myjavakeystore to generate the APK, located at: \\appleton\IET-Research-and-Scholarship\Innovating-Pedagogy-Programme\External\SALSA 194.2014\Team_Work_Area\WP2-beacon\keystore-for-app-signing - you may want to make a local copy of this
+3.	Use Password Gorilla (ask a member of LTT team to set this up) to retrieve the Key alias, Key store password and Key password, found under Projects -> Salsa -> KeyStore
+4.	Click next in the wizard in Android Studio after adding the key store details
+5.	Then click Finish and wait for the APK to be built
+6.	When it finishes click on the ‘Show in Explorer’ button of the dialog window that appears
+7.	Copy and rename (to the appropriate version name) the generated app-release.apk file to appleton: \\appleton\IET-Research-and-Scholarship\Innovating-Pedagogy-Programme\External\SALSA 194.2014\Team_Work_Area\WP2-beacon\app-releases
+
+## Installation guidance for the Salsa app
+How to install the .apk file on an Android Phone
+1.      On your phone, Go to security in settings and check “Unknown Sources” the security section is in different places on different devices, you might find it under the “General tab” is you’ve got one or possibly a section titled “Personal” so it might take a bit of browsing in the settings to find it.
+2.      Go to your Gmail account on your device - You’ll need to use the “Gmail” app though as other apps such as “inbox” won’t allow you to install directly from them.
+3.      Open the email with the .apk file attached and click on the .apk file attachment.
+4.      Follow the on screen instructions to install it.
+
+
