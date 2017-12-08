@@ -73,9 +73,9 @@ Once you’ve added new content or edited existing you’ll need to recompile th
 
 ## Installation guidance for the Salsa app
 How to install the .apk file on an Android Phone
-1.      On your phone, Go to security in settings and check “Unknown Sources” the security section is in different places on different devices, you might find it under the “General tab” is you’ve got one or possibly a section titled “Personal” so it might take a bit of browsing in the settings to find it.
-2.      Go to your Gmail account on your device - You’ll need to use the “Gmail” app though as other apps such as “inbox” won’t allow you to install directly from them.
-3.      Open the email with the .apk file attached and click on the .apk file attachment.
-4.      Follow the on screen instructions to install it.
+1. On your phone, Go to security in settings and check “Unknown Sources” the security section is in different places on different devices, you might find it under the “General tab” is you’ve got one or possibly a section titled “Personal” so it might take a bit of browsing in the settings to find it.
+1. Go to your Gmail account on your device - You’ll need to use the “Gmail” app though as other apps such as “inbox” won’t allow you to install directly from them.
+1. Open the email with the .apk file attached and click on the .apk file attachment.
+1. Follow the on screen instructions to install it.
 
 
