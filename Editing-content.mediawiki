@@ -36,6 +36,7 @@ T- how to fork a project
 This is placed in [your_install_directory]\SalsaBeacons\app\src\main\assets\ and then referenced from the value you place in <uri> in any of the XML config files. The content to be placed in assets should be written in HTML5 and use relative links for all images, CSS and javascript.
 The structure of the assets directory is as follows: 
 
+<pre>
 assets
 |---- beacons
 |     |---- beacon_1_2
@@ -58,6 +59,7 @@ assets
 |---- images
 |     |---- 3-stripe.png
 |     |---- salsa-logo.png
+</pre>
 
 ## Recompiling the Salsa app
 Once you’ve added new content or edited existing you’ll need to recompile the app to include this content. To do this you’ll need to:
