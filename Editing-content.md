@@ -2,18 +2,18 @@
 
 The Salsa app is compiled with the content that it uses and so to add content means the need to recompile the app. To do this you’ll need a copy of the code and also a way of compiling it. Here’s a rundown of what you need to do to set up your environment:
 
-1.	Install Java Development Kit (JDK) 7 or later I’ve installed 8: http://www.oracle.com/technetwork/java/javase/downloads/index.html
+1. Install Java Development Kit (JDK) 7 or later I’ve installed 8: http://www.oracle.com/technetwork/java/javase/downloads/index.html
 1. Download this to your desktop (e.g. jdk-8u111-windows-x64.exe)
 ⋅⋅1. Click on this file to install
 ⋅⋅1. Set up JAVA_HOME path on your computer 
-⋅⋅i.	Windows: right click on Computer->Properties->Advanced System Settings->Environment Variables->System Variables. “New…” : Variable name ‘JAVA_HOME’ Variable value: [path to where the main directory is, e.g. C:\Program Files\Java\jdk1.9.0_111]
-2.	Install Android Studio: https://developer.android.com/sdk/index.html
-3.	Create a folder on your C: Drive to store your working SALSA folder, e.g. “AndroidStudioProjects”
-4.	Clone the code from GitHub: https://github.com/IET-OU/Salsa.git
+i.	Windows: right click on Computer->Properties->Advanced System Settings->Environment Variables->System Variables. “New…” : Variable name ‘JAVA_HOME’ Variable value: [path to where the main directory is, e.g. C:\Program Files\Java\jdk1.9.0_111]
+1. Install Android Studio: https://developer.android.com/sdk/index.html
+1. Create a folder on your C: Drive to store your working SALSA folder, e.g. “AndroidStudioProjects”
+1. Clone the code from GitHub: https://github.com/IET-OU/Salsa.git
  .	Click on “Clone or Download”
 a.	Choose “Download zip”, if you are not familiar with using Git. This will download “Salsa-master.zip” to your computer.
 b.	Unzip in your preferred place on your computer.
-5.	Import the SalsaBeacons project into Android Studio.
+1. Import the SalsaBeacons project into Android Studio.
  .	“Import project…”
 a.	Go to the directory you’ve downloaded, go into it and at near the top you’ll find an Android Studio icon “Ok “ on this
 b.	Check proxy settings in Android Studio (details here)
