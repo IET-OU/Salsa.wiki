@@ -3,9 +3,9 @@
 The Salsa app is compiled with the content that it uses and so to add content means the need to recompile the app. To do this you’ll need a copy of the code and also a way of compiling it. Here’s a rundown of what you need to do to set up your environment:
 
 1.	Install Java Development Kit (JDK) 7 or later I’ve installed 8: http://www.oracle.com/technetwork/java/javase/downloads/index.html
-a.	Download this to your desktop (e.g. jdk-8u111-windows-x64.exe)
-b.	Click on this file to install
-c.	Set up JAVA_HOME path on your computer 
+1. Download this to your desktop (e.g. jdk-8u111-windows-x64.exe)
+1. Click on this file to install
+1. Set up JAVA_HOME path on your computer 
 i.	Windows: right click on Computer->Properties->Advanced System Settings->Environment Variables->System Variables. “New…” : Variable name ‘JAVA_HOME’ Variable value: [path to where the main directory is, e.g. C:\Program Files\Java\jdk1.9.0_111]
 2.	Install Android Studio: https://developer.android.com/sdk/index.html
 3.	Create a folder on your C: Drive to store your working SALSA folder, e.g. “AndroidStudioProjects”
