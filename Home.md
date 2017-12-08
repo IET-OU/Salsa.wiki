@@ -1,4 +1,4 @@
-# Welcome to the SALSA project guide
+# Welcome to the SALSA project
 
 This will tell you how to set up and install the SALSA system, developed by the Institute of Educational Technology at The Open University, UK. This includes: 
 
@@ -13,3 +13,4 @@ This will tell you how to set up and install the SALSA system, developed by the 
 We would really appreciate your feedback on bugs, desired features, and the like:
 
 * The SALSA app: https://github.com/IET-OU/Salsa/issues
+* The documentation itself
