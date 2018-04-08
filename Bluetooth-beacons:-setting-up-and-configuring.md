@@ -4,6 +4,14 @@ This guide explains how to set up and configure Bluetooth beacons: we describe t
 
 # What you'll need
 
-* Bluetooth beacons: we used Bluesense Networks' beacons. 
+* Bluetooth beacons: we used Bluesense Networks' [bluebar beacons](http://bluesensenetworks.com/product/bluebar-beacon/)
 * Registration on Bluesense Networks' website. This is provided once you purchase beacons. You will need this to configure beacons
 * Bluesense beacon app: to set up the beacons. This only works on iPhone, the Android app does not appear to work very well.
+
+## Hardware setting up the beacons
+The Bluesense Networks' bluetooth beacons require little hardware setting up beyond adding a battery: these are the round pill shaped batteries which will give you an operating life of approximately 18 months to 2 years. The only two settings you have control over to change battery life is the frequency of broadcasting, and the power output. Changing these settings using the configuration software will change the battery life.
+
+## Configuring the beacons (software)
+This process took us some getting used to, but becomes a sequence you can follow: you move between the Bluesense Networks website, and the iPhone beacon app.
+
+(instructions here)
