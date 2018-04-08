@@ -1,11 +1,14 @@
 # Welcome to the SALSA project
 
-This will tell you how to set up and install the SALSA system, developed by the Institute of Educational Technology at The Open University, UK. This includes: 
+SALSA is an Android app that is triggered by Bluetooth beacons as the user passes by a beacon with their phone. It is intended to prompt the app user that there is content of interest related to the place they are visiting.
 
-* information about **app releases**
-* information about **supporting apps** you need
-* **technical documents**
-* **dissemination materials**: examples of materials we've used to engage others in our project, and to encourage people to take part
+The user is prompted by a phone vibration to check a summary screen on their phone, which leads to locally hosted web pages (served from the user's phone) to provide information about something of interest in the immediate locality. It was originally developed to provide English language activities related to places for students learning English as a Second or Other Language, but could be adopted to provide any location-triggered content. 
+
+This guide will tell you how to set up and install the SALSA system, developed by the Institute of Educational Technology at The Open University, UK. This guide includes: 
+
+* information about **app releases**: what is contained within the distributed SALSA app, and links to other versions
+* information about **setting up a development environment**: what you need to edit the existing SALSA app or change it for your own purposes
+* **dissemination materials**: examples of materials we've used to engage others in our project, and to encourage people and organisations to try the SALSA app or host a beacon that triggers local content
 
 08/12/2017: this document first started, more content coming soon, keep watching!
 
