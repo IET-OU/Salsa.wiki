@@ -5,7 +5,7 @@ This guide explains how to set up and configure Bluetooth beacons: we describe t
 # What you'll need
 
 * Bluetooth beacons: we used Bluesense Networks' [bluebar beacons](http://bluesensenetworks.com/product/bluebar-beacon/)
-* Registration on Bluesense Networks' [ProximitySense website](http://proximitysense.com/). This is provided once you purchase beacons. You will need this to configure beacons
+* Registration on Bluesense Networks' [ProximitySense website](http://proximitysense.com/). This is provided once you purchase beacons. You will need this to change the beacons' configuration parameters.
 * Bluesense beacon app: to set up the beacons. This only works on iPhone, the Android app does not appear to work very well.
 
 ## Hardware setting up the beacons
