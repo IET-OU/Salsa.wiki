@@ -1,6 +1,6 @@
 Bluetooth beacons are required to trigger the SALSA app. The SALSA app is 'listening' for transmissions from bluetooth beacons configured to broadcast the correct output.
 
-This guide explains how to set up and configure Bluetooth beacons: we describe the beacons used in the SALSA trials.
+This guide explains how to set up and configure Bluetooth beacons: we describe the process used with Bluesense Networks' beacons used in the SALSA trials.
 
 # What you'll need
 
