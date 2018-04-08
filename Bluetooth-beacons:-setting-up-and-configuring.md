@@ -14,4 +14,4 @@ The Bluesense Networks' bluetooth beacons require little hardware setting up bey
 ## Configuring the beacons (software)
 This process took us some getting used to, but becomes a sequence you can follow: you move between the Bluesense Networks website, and the iPhone beacon app.
 
-(instructions here)
+(instructions to be added here)
