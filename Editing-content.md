@@ -1,6 +1,8 @@
 # Adding content to the Salsa app
 
-The Salsa app is compiled with the content that it uses and so to add content means the need to recompile the app. To do this you’ll need a copy of the code and also a way of compiling it. Here’s a rundown of what you need to do to set up your environment:
+The Salsa app is compiled with the content that it uses and so to add content, you need to recompile the app. To do this you’ll need a copy of the code and also the software set up on your PC to compile it. 
+
+Here’s a rundown of what you need to do to set up your environment.
 
 1. Install Java Development Kit (JDK) 7 or later. We have tested using JDK 8: http://www.oracle.com/technetwork/java/javase/downloads/index.html
 1. Download this to your desktop (e.g. jdk-8u111-windows-x64.exe)
