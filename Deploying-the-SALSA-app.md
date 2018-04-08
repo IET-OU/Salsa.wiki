@@ -1,1 +1,1 @@
-(guide on how to get the app onto user's smartphones)
+(guide on how to get the app onto user's smartphones to be put here)
