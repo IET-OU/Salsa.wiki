@@ -6,7 +6,7 @@ The user is prompted by a phone vibration to check a summary screen on their pho
 
 This guide is aimed at potential SALSA administrators and developers, and will tell you how to set up and install the SALSA system for your own use. Currently the app will give you 12 language learning scenarios but these can be changed to other content you may wish to trigger. This guide includes: 
 
-* information about **app releases**: what is contained within [the distibuted app](https://github.com/IET-OU/Salsa/wiki/SALSA:-English-Language-Learning-app), and links to other versions
+* information about **app releases**: what is contained within [the distributed app](https://github.com/IET-OU/Salsa/wiki/SALSA:-English-Language-Learning-app), and links to other versions
 * information about **setting up a development environment**: what you need to edit the existing SALSA app or change it for your own purposes
 * **dissemination materials**: examples of materials we've used to engage others in our project, and to encourage people and organisations to try the SALSA app or host a beacon that triggers local content
 
