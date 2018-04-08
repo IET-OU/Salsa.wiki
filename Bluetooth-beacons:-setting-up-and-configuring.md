@@ -6,7 +6,7 @@ This guide explains how to set up and configure Bluetooth beacons: we describe t
 
 * Bluetooth beacons: we used Bluesense Networks' [bluebar beacons](http://bluesensenetworks.com/product/bluebar-beacon/)
 * Registration on Bluesense Networks' [ProximitySense website](http://proximitysense.com/). This is provided once you purchase beacons. You will need this to change the beacons' configuration parameters.
-* Bluesense beacon app [Beacon Configuration Utility](https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=837933983) to set up the beacons. This only works on iPhone, the Android app does not appear to work very well.
+* Bluesense beacon app [Beacon Configuration Utility](https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=837933983) to set up the beacons. This only works on iOS (8.0 and later), the Android version of the app does not appear to work very well.
 
 ## Hardware setting up the beacons
 The Bluesense Networks' bluetooth beacons require little hardware setting up beyond adding a battery: these are the round pill shaped batteries (3v Lithium CR2450) which will give you an operating life of approximately 18 months to 2 years. The only two settings you have control over to change battery life is the frequency of broadcasting, and the power output. Changing these settings using the configuration software will change the battery life.
