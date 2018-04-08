@@ -15,6 +15,7 @@ In the current language learning app, the content for each scenario is structure
 * Vocabulary: a list of key terms used in the scenario, presented as written explanations with linked audio files offering correct pronunciation
 * Grammar: examples of grammar used in the current scenario explained and used as a focus for learning
 * Further activities: additional activities encouraging further exploration and reflection. This section would in some cases include links to external web resources, requiring an internet connection (WiFi or 3G/4G)
+
 These sub-sections were chosen to provide a spread of different types of language learning materials, some which would be appropriate for learning quickly on the spot and others that might require more extended engagment: the SALSA project was a trial to find out what sort of learning materials were appropriate for learning at a location and which our participants would prefer to explore at home or elsewhere. Current content includes text, images, and audio files.
 
 Sub-sections were navigated either through hyperlinks in the page content, or using the navigation bar at the top right of the screen. Clicking on the SALSA icon (top left) would take the user to the list of locations visited, allowing later re-visiting of the different scenarios.
