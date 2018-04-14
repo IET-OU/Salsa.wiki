@@ -14,4 +14,6 @@ The Bluesense Networks' bluetooth beacons require adding a battery: these are th
 ## Configuring the beacons (software)
 This process took us some getting used to, but becomes a sequence you can follow: you move between the Bluesense Networks website, and the iPhone beacon app.
 
+First, you need to set up the beacons on the Bluesense Networks' [ProximitySense website](http://proximitysense.com/). When you've purchased your beacons, these will be associated with you. We have found the Bluesense staff to be very helpful in offering support, e.g. transferring ownership of beacons. 
+
 (instructions to be added here)
