@@ -16,4 +16,10 @@ This process took us some getting used to, but becomes a sequence you can follow
 
 First, you need to set up the beacons on the Bluesense Networks' [ProximitySense website](http://proximitysense.com/). When you've purchased your beacons, these will be associated with you. We have found the Bluesense staff to be very helpful in offering support, e.g. transferring ownership of beacons. 
 
+(DRAFT)
+Create a list of your beacons in a spreadsheet. The Bluesense beacons come with MAC address, Major and Minor IDs, and Serial Number on a label on their cover but we found this can get covered up or rubbed off so you can find yourself in difficulties working out unknown beacons a few months later. While they are new, get these details onto a separate spreadsheet, and add your own identifying labels. 
+Go to the website
+GO to list of beacons
+
+For each beacon, set up name. We used the convention Salsa_(Major ID)_(Minor ID), so for example "Salsa_3_1". We labelled the cases of each of the beacons with this ID. 
 (instructions to be added here)
