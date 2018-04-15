@@ -49,6 +49,10 @@ Make sure you are near the beacons you wish to configure or update: we generally
 
 The first time you use the app to configure a beacon you've not used with that installation of the app before, you'll be asked to pair with the beacon. Once you've done this the first time, you won't be asked to do it again.
 
+(image of app screen with request to pair with beacon)
+
+
+
 
 
 
