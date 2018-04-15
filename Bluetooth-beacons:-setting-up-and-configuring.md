@@ -63,7 +63,9 @@ You will be shown a configuration screen for the specific beacon.
 
 Click on 'Update' (the bottom left icon on the page) and the phone app will update the beacon with the settings you have configured in the Blue Sense Proximity Sense website. Click on the 'Refresh' icon (the  bottom centre icon on the page) and the new details will appear. 
 
-The best way to confirm settings are taking effect is to configure the beacons once you have configured the SALSA app, and loaded it onto an Android phone. This should then be set up near the beacon you are configuring, and as changes are made using the Beacon Configuration Utility, the Android smartphone SALSA app will register the updated beacon nearby and indicate the presence of the changed beacon.
+The best way to confirm settings are taking effect is to configure the beacons once you have configured the SALSA app (link to 'setting up content') , and loaded it onto an Android phone. This should then be set up near the beacon you are configuring, and as changes are made using the Beacon Configuration Utility, the Android smartphone SALSA app will register the updated beacon nearby and indicate the presence of the changed beacon.
+
+You have now configured the beacons, and they are ready for deployment in the field (link to deployment hints page from here).
 
 
 
