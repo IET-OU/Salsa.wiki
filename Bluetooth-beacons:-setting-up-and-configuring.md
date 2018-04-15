@@ -45,19 +45,20 @@ Once you have saved the configuration for each beacon, you will see the "In Sync
 **Setting up the beacons using the Beacon Configuration Utility**
 Now, change to your iPhone, with the Beacon Configuration Utility installed. Make sure you have a connection to the internet (either WiFi or via 3G/4G): you will need to bring down settings from the Bluesense Networks proximitysense website and pass these to the beacons. This step will not work if you don't have an internet connection.
 
-Make sure you are near the beacons you wish to configure or update: we generally test on the same tabletop, but it will work within a few metres.
+You will be asked to login with your Proximity Sense website login and password.
 
-The first time you use the app to configure a beacon you've not used with that installation of the app before, you'll be asked to pair with the beacon. Once you've done this the first time, you won't be asked to do it again.
+When configuring, make sure you are near the beacons you wish to configure or update: we generally test on the same tabletop, but it will work within a few metres.
 
 (image of app screen with request to pair with beacon)
 
+The app will scan for beacons nearby that are broadcasting. By default each Blue Sense Beacon will indicate its generic model name (e.g. Bluebar) and all beacons will indicate their serial number: as noted earlier, it's a good plan to write down the serial numbers of all beacons in a spreadsheet in case the external label on the case becomes damaged.
+
+(image of scanning screen)
+
+Click on the beacon you wish to configure.  The first time you use the app to configure a beacon you've not used with that installation of the app before, you'll be asked to pair with the beacon. Once you've done this the first time, you won't be asked to do it again.
+
+You will be shown a configuration screen for the specific beacon.
+
+(image of beacons details screen)
 
 
-
-
-
-
-
-
-
-Note:  We have found the Blue Sense support staff to be very helpful in offering support, e.g. transferring ownership of beacons. 
