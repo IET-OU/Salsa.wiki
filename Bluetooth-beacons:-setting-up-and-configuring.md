@@ -56,9 +56,4 @@ The first time you use the app to configure a beacon you've not used with that i
 
 
 
- We have found the Bluesense staff to be very helpful in offering support, e.g. transferring ownership of beacons. 
-Go to the website
-GO to list of beacons
-
-
-(instructions to be added here)
+Note:  We have found the Blue Sense support staff to be very helpful in offering support, e.g. transferring ownership of beacons. 
