@@ -21,16 +21,16 @@ First, you need to set up the beacons on the Bluesense Networks' [ProximitySense
 These are the characteristics we listed:
 Name/Major ID/Minor ID/Serial Number/Physical location/Content Path/Content Description
 
-Name: e.g. SALSA_3-1
-Major ID: e.g. 3 (this value can be set in the Bluesense beacons website)
-Minor ID: e.g. 1 (this value can be set in the Bluesense beacons website)
-Physical location: this is where the beacon has been put up
-Content path: this is the path to the assets linked with the beacons, held within Android Studio, e.g. file:///android_asset/1_council_offices/index.html
-Content Description: a plain text description of the content associated with the beacon
+* Name: e.g. SALSA_3-1. For each beacon, set up name. We used the convention Salsa_(Major ID)-(Minor ID), so for example "Salsa_3_1". We labelled the cases of each of the beacons with this ID. 
+* Major ID: e.g. 3 (this value can be set in the Bluesense beacons website). We used the "Major" as a unique identifier for each scenario that was being triggered.
+* Minor ID: e.g. 1 (this value can be set in the Bluesense beacons website). We used the "Minor" as the individual instances of each scenario: in most cases we only had one instance of a scenario (e.g. "At the Train Station") but some cases where the same scenario was triggered by more than one beacon, e.g. the same "On the bus" scenario was triggered by each of ten buses serving the same bus route, so we had beacons Salsa_7_1 to Salsa_7-10 with the same Content Path (see below)
+* Physical Location: this is where the beacon has been put up
+* Content Path: this is the path to the assets linked with the beacons, held within Android Studio, e.g. file:///android_asset/1_council_offices/index.html
+* Content Description: a plain text description of the content associated with the beacon
 
 
 Go to the website
 GO to list of beacons
 
-For each beacon, set up name. We used the convention Salsa_(Major ID)_(Minor ID), so for example "Salsa_3_1". We labelled the cases of each of the beacons with this ID. 
+
 (instructions to be added here)
