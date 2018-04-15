@@ -42,7 +42,7 @@ Signal Strength is a crude indicator of how far the signal will travel. However,
 
 Once you have saved the configuration for each beacon, you will see the "In Synch" tick box for each beacon you have worked on is no longer ticked: you need to pass these settings to the beacon unit itself by linking to the beacons from the Beacon Configuration Utility app on a smartphone (we have found only the iOS (iPhone) app to work, not the Android version).
 
-**Setting up the beacons using the Beacon Configuration Utility**
+(3) **Setting up the beacons using the Beacon Configuration Utility**
 Now, change to your iPhone, with the Beacon Configuration Utility installed. Make sure you have a connection to the internet (either WiFi or via 3G/4G): you will need to bring down settings from the Bluesense Networks proximitysense website and pass these to the beacons. This step will not work if you don't have an internet connection.
 
 You will be asked to login with your Proximity Sense website login and password.
