@@ -9,8 +9,8 @@ This guide will take you through setting up a Windows PC to enable editing of co
 
 
 # Setting up the development environment 
-
-You need to install
-Java Development Kit
-Android Studio
+_(Instructions to be added)_
+_You need to install_
+_* Java Development Kit_
+_* Android Studio_
 
