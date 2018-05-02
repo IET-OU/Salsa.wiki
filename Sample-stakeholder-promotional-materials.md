@@ -6,9 +6,11 @@ It is important to communicate with owners of locations where you would like to 
 
 (File)
 
-Sample text:
+## Sample information sheet for property owner hosting a beacon
 
-## (Project title)
+
+(Project logo)
+### (Project title)
 Lead contact, address
 Email: 	(lead contact)
 Phone:	 (lead contact) (office hours)
@@ -22,6 +24,8 @@ We are interested to find out if language learners find it useful to have langua
 
 ### What is a beacon and what does it do? 
 The beacon does not record any information about people near it, or what they do on their phones. It just sends out a signal – it doesn’t record any data.
+
+(image of beacon)
 
 A beacon is a small Bluetooth radio transmitting device. It sends out a low powered radio signal that can be picked up by smartphones with Bluetooth enabled. It operates at a similar frequency to WiFi, but won’t interfere. Like WiFi it is affected by obstacles, so need to be positioned without too many obstructions between the beacon and the users. Beacons are powered by small watch batteries that last over a year. 
 
