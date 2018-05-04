@@ -20,4 +20,4 @@ We would really appreciate your feedback on bugs, desired features, and the like
 * The SALSA app: https://github.com/IET-OU/Salsa/issues
 * The documentation itself
 
-[[https://github.com/IET-OU/Salsa/blob/master/app/src/main/res/drawable-hdpi/ab_solid_example.9.png|alt=test]]
+[[images/salsa-logo.png|alt=test]]
