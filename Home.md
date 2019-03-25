@@ -12,7 +12,7 @@ This guide is aimed at potential SALSA administrators and developers, and will t
 * information about **setting up a development environment**: what you need to edit the existing SALSA app or change it for your own purposes
 * **dissemination materials**: examples of materials we've used to engage others in our project, and to encourage people and organisations to try the SALSA app or host a beacon that triggers local content
 
-SALSA was  developed by the Institute of Educational Technology at The Open University, UK as part of the MK:Smart Open Challenges, and extended through Open University HEIF funding.
+SALSA was developed in 2015 by the Institute of Educational Technology at The Open University, UK as part of the MK:Smart Open Challenges, and extended through Open University HEIF funding.
 
 ## Feedback
 We would really appreciate your feedback on bugs, desired features, and the like:
