@@ -14,7 +14,7 @@ The Bluesense Networks' bluetooth beacons require adding a battery: these are th
 ## Configuring the beacons (software)
 To configure the beacons, you move between the Bluesense Networks website, and the iPhone beacon app.
 
-(1)First, set up a spreadsheet with all your beacons.
+(1) Set up a spreadsheet with all your beacons.
 **Create a list of your beacons in a spreadsheet.** The Bluesense beacons come with MAC address, Major and Minor IDs, and Serial Number on a label on their cover but we found this can get covered up or rubbed off so you can find yourself in difficulties working out unknown beacons a few months later. While they are new, get these details onto a separate spreadsheet, and add your own identifying labels. 
 These are the characteristics we listed:
 Name/Major ID/Minor ID/Serial Number/Physical location/Content Path/Content Description
@@ -28,7 +28,7 @@ Name/Major ID/Minor ID/Serial Number/Physical location/Content Path/Content Desc
 * Interval:the Advertising Interval, how frequently the beacon broadcasts (explained below)
 * Power: the Signal Strength that the beacon broadcasts (how 'loud' the radio broadcasts (explained below)
 
-(2) Second, you need to set up the beacons on the Bluesense Networks' [ProximitySense website](http://proximitysense.com/). When you've purchased your beacons, these will be associated with you. Go to the website, and go through the list of beacons associated with you. If necessary, you may wish to set up groups for different beacons if they are to be used for different purposes, we will assume a simple model here.
+(2) Set up the beacons on the Bluesense Networks' [ProximitySense website](http://proximitysense.com/). When you've purchased your beacons, these will be associated with you. Go to the website, and go through the list of beacons associated with you. If necessary, you may wish to set up groups for different beacons if they are to be used for different purposes, we will assume a simple model here.
 
 (image of the general proximity sense website here)
 
